@@ -1,0 +1,23 @@
+{
+  "title": "How many orders, how many labels? The identification width of ensemble audits",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Clinical services increasingly monitor a panel of diagnostic models through registry-level co-failure statistics: how often pairs of models miss the same case, how often triples do. We determine exactly what such a partial audit can certify, and what it costs.</p><p>The resolution of an <em>r</em>-order audit of <em>m</em> models is proved to equal <em>W</em>(<em>m</em>,<em>r</em>) = 2&#8201;inf<sub>deg q &le; r</sub>&#8201;max<sub>0 &le; k &le; m</sub> |1{k=0} &minus; q(k)|, and this number is simultaneously the largest possible disagreement about the all-miss probability between two panels sharing their first <em>r</em> joint moments. The representation reduces clinical audit design to polynomial approximation and yields: a two-sided bound pinning the exponential constant to 1/2; an order law <em>r</em>&#8902; = &radic;(2<em>m</em> ln(2/<em>&epsilon;</em>)) (1+o(1)); a four-regime classification including the exact terminal value 2<sup>&minus;m</sup>; a terminal-layer law with constants given by a Gaussian L<sup>1</sup> approximation problem; and a label budget of <em>O</em>(<em>m</em>/<em>&epsilon;</em><sup>2</sup>) in place of <em>O</em>(<em>m</em><sup>2</sup>/<em>&epsilon;</em><sup>2</sup>). For panels of ten to fifty models the budget is 8.4&times;10<sup>4</sup> to 4.1&times;10<sup>5</sup> chart reviews, a saving of 1.1 to 4.2 fold over auditing every order. Every constant is validated numerically against an independent computation and bound to a signed receipt.</p>",
+  "creators": [
+    {"name": "Liu, Xiaoan", "affiliation": "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"},
+    {"name": "Xu, Yuemin", "affiliation": "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"}
+  ],
+  "keywords": [
+    "clinical audit",
+    "diagnostic model panels",
+    "ensemble auditing",
+    "partial identification",
+    "minimax risk",
+    "polynomial approximation",
+    "label complexity"
+  ],
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "notes": "Code and derived data archived alongside the manuscript."
+}

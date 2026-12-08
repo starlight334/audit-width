@@ -1,0 +1,111 @@
+{
+  "fit_mult_1.0": {
+    "cA_max": "1.002835",
+    "cA_min": "0.855775",
+    "power_alpha": "0.014383"
+  },
+  "fit_mult_2.0": {
+    "cA_max": "0.683674",
+    "cA_min": "0.606571",
+    "power_alpha": "0.032033"
+  },
+  "r_star_drift": {
+    "m1024": {
+      "r_measured": 86,
+      "ratio_to_sqrt_2m_ln": "0.825590",
+      "theta_at_r_star": "0.201632"
+    },
+    "m256": {
+      "r_measured": 43,
+      "ratio_to_sqrt_2m_ln": "0.825590",
+      "theta_at_r_star": "0.217053"
+    },
+    "m4096": {
+      "r_measured": 173,
+      "ratio_to_sqrt_2m_ln": "0.830390",
+      "theta_at_r_star": "0.193197"
+    }
+  },
+  "theta_ladder": [
+    {
+      "m": 256,
+      "mult": 1.0,
+      "r": 16,
+      "theta": "0.363414",
+      "theta_sqrt_log_m": "0.855774",
+      "theta_times_m_pow_m025": "1.453655"
+    },
+    {
+      "m": 256,
+      "mult": 2.0,
+      "r": 32,
+      "theta": "0.257587",
+      "theta_sqrt_log_m": "0.606572",
+      "theta_times_m_pow_m025": "1.030349"
+    },
+    {
+      "m": 512,
+      "mult": 1.0,
+      "r": 23,
+      "theta": "0.355346",
+      "theta_sqrt_log_m": "0.887536",
+      "theta_times_m_pow_m025": "1.690321"
+    },
+    {
+      "m": 512,
+      "mult": 2.0,
+      "r": 45,
+      "theta": "0.251882",
+      "theta_sqrt_log_m": "0.629117",
+      "theta_times_m_pow_m025": "1.198160"
+    },
+    {
+      "m": 1024,
+      "mult": 1.0,
+      "r": 32,
+      "theta": "0.352957",
+      "theta_sqrt_log_m": "0.929255",
+      "theta_times_m_pow_m025": "1.996628"
+    },
+    {
+      "m": 1024,
+      "mult": 2.0,
+      "r": 64,
+      "theta": "0.244147",
+      "theta_sqrt_log_m": "0.642783",
+      "theta_times_m_pow_m025": "1.381105"
+    },
+    {
+      "m": 2048,
+      "mult": 1.0,
+      "r": 45,
+      "theta": "0.351322",
+      "theta_sqrt_log_m": "0.970095",
+      "theta_times_m_pow_m025": "2.363403"
+    },
+    {
+      "m": 2048,
+      "mult": 2.0,
+      "r": 91,
+      "theta": "0.238191",
+      "theta_sqrt_log_m": "0.657710",
+      "theta_times_m_pow_m025": "1.602353"
+    },
+    {
+      "m": 4096,
+      "mult": 1.0,
+      "r": 64,
+      "theta": "0.347717",
+      "theta_sqrt_log_m": "1.002836",
+      "theta_times_m_pow_m025": "2.781740"
+    },
+    {
+      "m": 4096,
+      "mult": 2.0,
+      "r": 128,
+      "theta": "0.237053",
+      "theta_sqrt_log_m": "0.683674",
+      "theta_times_m_pow_m025": "1.896424"
+    }
+  ]
+}

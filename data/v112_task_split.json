@@ -1,0 +1,111 @@
+{
+  "pooled": {
+    "q0.25": {
+      "D_endpoint_rate": "0.321970",
+      "V_window_rate": "0.479167",
+      "hidden_given_consistent": "0.231844",
+      "pairs": "2112"
+    },
+    "q0.50": {
+      "D_endpoint_rate": "0.447917",
+      "V_window_rate": "0.641098",
+      "hidden_given_consistent": "0.349914",
+      "pairs": "2112"
+    },
+    "q0.75": {
+      "D_endpoint_rate": "0.404356",
+      "V_window_rate": "0.642045",
+      "hidden_given_consistent": "0.399046",
+      "pairs": "2112"
+    }
+  },
+  "source": "CI\u52a8\u529b\u5b66\u5b9e\u9a8c/results/\u8f68\u8ff9.csv",
+  "summary": {
+    "hidden_gap_by_band": {
+      "q0.25": {
+        "max": "0.322086",
+        "min": "0.156410",
+        "spread": "0.165676"
+      },
+      "q0.50": {
+        "max": "0.570248",
+        "min": "0.193548",
+        "spread": "0.376700"
+      },
+      "q0.75": {
+        "max": "0.528620",
+        "min": "0.283133",
+        "spread": "0.245487"
+      }
+    },
+    "pairs_per_band_task": "66 x trajectories",
+    "tasks": "breast_cancer,digits",
+    "trajectories_total": "32"
+  },
+  "tasks": {
+    "breast_cancer": {
+      "q0.25": {
+        "D_endpoint_rate": "0.261364",
+        "P_k_positive_even": "0.115530",
+        "V_window_rate": "0.376894",
+        "even_over_odd": "0.442029",
+        "hidden_given_consistent": "0.156410",
+        "identity_residual": "1.387779e-17",
+        "pairs": "1056",
+        "trajectories": "16"
+      },
+      "q0.50": {
+        "D_endpoint_rate": "0.354167",
+        "P_k_positive_even": "0.125000",
+        "V_window_rate": "0.479167",
+        "even_over_odd": "0.352941",
+        "hidden_given_consistent": "0.193548",
+        "identity_residual": "0.000000e+00",
+        "pairs": "1056",
+        "trajectories": "16"
+      },
+      "q0.75": {
+        "D_endpoint_rate": "0.371212",
+        "P_k_positive_even": "0.178030",
+        "V_window_rate": "0.549242",
+        "even_over_odd": "0.479592",
+        "hidden_given_consistent": "0.283133",
+        "identity_residual": "5.551115e-17",
+        "pairs": "1056",
+        "trajectories": "16"
+      }
+    },
+    "digits": {
+      "q0.25": {
+        "D_endpoint_rate": "0.382576",
+        "P_k_positive_even": "0.198864",
+        "V_window_rate": "0.581439",
+        "even_over_odd": "0.519802",
+        "hidden_given_consistent": "0.322086",
+        "identity_residual": "0.000000e+00",
+        "pairs": "1056",
+        "trajectories": "16"
+      },
+      "q0.50": {
+        "D_endpoint_rate": "0.541667",
+        "P_k_positive_even": "0.261364",
+        "V_window_rate": "0.803030",
+        "even_over_odd": "0.482517",
+        "hidden_given_consistent": "0.570248",
+        "identity_residual": "0.000000e+00",
+        "pairs": "1056",
+        "trajectories": "16"
+      },
+      "q0.75": {
+        "D_endpoint_rate": "0.437500",
+        "P_k_positive_even": "0.297348",
+        "V_window_rate": "0.734848",
+        "even_over_odd": "0.679654",
+        "hidden_given_consistent": "0.528620",
+        "identity_residual": "0.000000e+00",
+        "pairs": "1056",
+        "trajectories": "16"
+      }
+    }
+  }
+}

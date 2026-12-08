@@ -1,0 +1,173 @@
+{
+  "I_projection_identity": {
+    "m_16_r_3": {
+      "residual_squared": "0.375644994840",
+      "product_formula": "0.375644994840",
+      "relative_difference": "0.000e+00"
+    },
+    "m_32_r_4": {
+      "residual_squared": "0.461980697275",
+      "product_formula": "0.461980697275",
+      "relative_difference": "1.202e-16"
+    },
+    "m_64_r_4": {
+      "residual_squared": "0.678427119317",
+      "product_formula": "0.678427119317",
+      "relative_difference": "1.636e-16"
+    },
+    "m_64_r_8": {
+      "residual_squared": "0.283683673830",
+      "product_formula": "0.283683673830",
+      "relative_difference": "1.957e-16"
+    },
+    "m_128_r_6": {
+      "residual_squared": "0.682829662288",
+      "product_formula": "0.682829662288",
+      "relative_difference": "0.000e+00"
+    },
+    "m_128_r_20": {
+      "residual_squared": "0.031830490345",
+      "product_formula": "0.031830490345",
+      "relative_difference": "1.308e-15"
+    },
+    "m_256_r_10": {
+      "residual_squared": "0.623828993513",
+      "product_formula": "0.623828993513",
+      "relative_difference": "5.339e-16"
+    }
+  },
+  "U_upper_bound": {
+    "m_16_r_3": {
+      "width": "0.291667",
+      "upper_bound": "0.784723",
+      "honoured": 1,
+      "ratio": "0.371681"
+    },
+    "m_32_r_4": {
+      "width": "0.310816",
+      "upper_bound": "0.825053",
+      "honoured": 1,
+      "ratio": "0.376722"
+    },
+    "m_64_r_4": {
+      "width": "0.392211",
+      "upper_bound": "0.907647",
+      "honoured": 1,
+      "ratio": "0.432118"
+    },
+    "m_64_r_8": {
+      "width": "0.206195",
+      "upper_bound": "0.730553",
+      "honoured": 1,
+      "ratio": "0.282245"
+    },
+    "m_128_r_6": {
+      "width": "0.381387",
+      "upper_bound": "0.909072",
+      "honoured": 1,
+      "ratio": "0.419534"
+    },
+    "m_128_r_20": {
+      "width": "0.053084",
+      "upper_bound": "0.424019",
+      "honoured": 1,
+      "ratio": "0.125192"
+    },
+    "m_256_r_10": {
+      "width": "0.345790",
+      "upper_bound": "0.888755",
+      "honoured": 1,
+      "ratio": "0.389073"
+    }
+  },
+  "S_small_block": {
+    "n_16_d_1": {
+      "d_squared_over_n": "0.062500",
+      "width": "0.468750",
+      "above_quarter": 1
+    },
+    "n_32_d_1": {
+      "d_squared_over_n": "0.031250",
+      "width": "0.484375",
+      "above_quarter": 1
+    },
+    "n_64_d_2": {
+      "d_squared_over_n": "0.062500",
+      "width": "0.469697",
+      "above_quarter": 1
+    },
+    "n_128_d_2": {
+      "d_squared_over_n": "0.031250",
+      "width": "0.484615",
+      "above_quarter": 1
+    },
+    "n_256_d_4": {
+      "d_squared_over_n": "0.062500",
+      "width": "0.469930",
+      "above_quarter": 1
+    },
+    "n_512_d_5": {
+      "d_squared_over_n": "0.048828",
+      "width": "0.476329",
+      "above_quarter": 1
+    },
+    "n_1024_d_8": {
+      "d_squared_over_n": "0.062500",
+      "width": "0.469989",
+      "above_quarter": 1
+    }
+  },
+  "P_product_bound": {
+    "t_2_n_16_d_1": {
+      "m": 32,
+      "r": 3,
+      "width": "0.379902",
+      "product_bound": "0.062500",
+      "honoured": 1
+    },
+    "t_3_n_16_d_1": {
+      "m": 48,
+      "r": 5,
+      "width": "0.306208",
+      "product_bound": "0.015625",
+      "honoured": 1
+    },
+    "t_2_n_64_d_2": {
+      "m": 128,
+      "r": 5,
+      "width": "0.413379",
+      "product_bound": "0.062500",
+      "honoured": 1
+    },
+    "t_3_n_64_d_1": {
+      "m": 192,
+      "r": 5,
+      "width": "0.439960",
+      "product_bound": "0.015625",
+      "honoured": 1
+    }
+  },
+  "B_band": {
+    "m_64": {
+      "eps_0.200": "0.988515",
+      "eps_0.100": "1.083303",
+      "eps_0.050": "1.106399",
+      "eps_0.020": "1.164977",
+      "eps_0.010": "1.194713"
+    },
+    "m_128": {
+      "eps_0.200": "0.990230",
+      "eps_0.100": "1.072415",
+      "eps_0.050": "1.104483",
+      "eps_0.020": "1.153268",
+      "eps_0.010": "1.190386"
+    },
+    "m_256": {
+      "eps_0.200": "0.947327",
+      "eps_0.100": "1.047192",
+      "eps_0.050": "1.106399",
+      "eps_0.020": "1.164977",
+      "eps_0.010": "1.167561"
+    }
+  }
+}

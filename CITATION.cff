@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying preprint, please cite it as below."
+type: software
+title: "audit-width: code and derived data for 'How many orders, how many labels? The identification width of ensemble audits'"
+abstract: >-
+  Verification scripts and derived outputs for the preprint on the identification width of
+  ensemble audits, framed for clinical monitoring: the width identity, the two-sided bound and
+  order law, the four-regime classification, the terminal layer, the label budget, and the
+  clinical cost table.
+authors:
+  - family-names: Liu
+    given-names: Xiaoan
+    affiliation: "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"
+    orcid: "https://orcid.org/0009-0009-2516-7476"
+  - family-names: Xu
+    given-names: Yuemin
+    affiliation: "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"
+    orcid: "https://orcid.org/0009-0000-3779-1772"
+version: 0.2.0
+date-released: 2026-12-08
+license: CC-BY-4.0
+keywords:
+  - clinical audit
+  - ensemble auditing
+  - partial identification
+  - minimax risk
+  - polynomial approximation
+  - label complexity
