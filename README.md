@@ -5,6 +5,8 @@ Code, proofs and derived data for
 > **How many orders, how many labels? The identification width of ensemble audits**
 > Xiaoan Liu, Yuemin Xu (corresponding)
 
+Archived preprint: [10.5281/zenodo.24978769](https://doi.org/10.5281/zenodo.24978769) · [record](https://zenodo.org/records/24978769)
+
 A partial audit of a model ensemble, as run by a clinical service, sees only low-order joint error statistics. This repository gives the exact resolution of such an audit, its sharp asymptotics in three regimes, and the label cost of reaching a target tolerance — including the cost table a department would read: for 10 to 50 diagnostic models, 8.4×10⁴ to 4.1×10⁵ chart reviews and a 1.1 to 4.2 fold saving over auditing every order.
 
 ## What is here
@@ -16,7 +18,7 @@ A partial audit of a model ensemble, as run by a clinical service, sees only low
 | `paper/manuscript.pdf` | 8-page preprint build |
 | `code/` | verification scripts (see `code/README.md`) |
 | `data/` | derived outputs quoted in the manuscript |
-| `receipts/` | Ed25519-signed entries of the hash-chained verification ledger |
+| `data/` | derived outputs quoted in the manuscript; each file names the receipt that produced it |
 
 ## The four statements
 
@@ -43,9 +45,12 @@ Every number quoted in the manuscript is produced by one of these scripts and bo
 
 ```bibtex
 @misc{liu2026auditwidth,
-  title  = {How many orders, how many labels? The identification width of ensemble audits},
-  author = {Liu, Xiaoan and Xu, Yuemin},
-  year   = {2026},
-  note   = {Preprint}
+  title     = {How many orders, how many labels? The identification width of ensemble audits},
+  author    = {Liu, Xiaoan and Xu, Yuemin},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24978769},
+  url       = {https://doi.org/10.5281/zenodo.24978769},
+  note      = {Preprint}
 }
 ```
