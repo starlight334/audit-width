@@ -31,7 +31,7 @@ A hospital that deploys ten diagnostic models for the same finding does not care
 
 Estimating $p_0$ by direct annotation is expensive: every case must be read against every model. Real registries therefore record something cheaper, co-failure statistics. They log how often a *specified pair* of models both missed, how often a *specified triple* did, and so on. An audit of order $r$ uses all statistics up to $r$ simultaneously.
 
-The practical question is quantitative. Given $r$, how wrong can a panel be while producing exactly the co-failure statistics we observed? That number is the certification this audit can honestly issue. And given a tolerance $\varepsilon$, how many orders must be audited and how many chart reviews does it cost?
+The practical question is quantitative. Given $r$, how wrong can a panel be while producing exactly the co-failure statistics we observed? That number is what this audit can certify. And given a tolerance $\varepsilon$, how many orders must be audited and how many chart reviews does it cost?
 
 **Contributions.**
 
@@ -140,7 +140,7 @@ $$\frac{d!}{\|\mathrm{He}_d\|_\infty}\le C_d\le\sqrt{d!},$$
 
 with $C_0=1$, $C_1=\sqrt{2/\pi}=0.797885$, $C_2=4a\varphi(a)=0.857135$ at $a=\Phi^{-1}(3/4)$, $C_3=4\ln2/\sqrt{2\pi}=1.106062$; hence $K_0=0.751125$, $K_1=0.665671$, $K_2=0.6197$, $K_3=0.5881$.
 
-**Open problem.** Whether $\log C_d=\frac12\log(d!)-\beta d+o(d)$ for some $\beta>0$. This affects only the prefactor at order $m-s$, a regime no clinical audit reaches: Theorem 3 puts the optimum at $r\approx\sqrt m$.
+**Open problem.** Whether $\log C_d=\frac12\log(d!)-\beta d+o(d)$ for some $\beta>0$. The constant enters only at order $m-s$, while Theorem 3 puts the optimum at $r\approx\sqrt m$.
 
 # 6 The label cost
 
@@ -182,27 +182,29 @@ Three readings.
 
 **At department scale the saving is real but modest.** Ten models: $1.08$ fold, at an order of nine. Twenty: $1.69$. Fifty: $3.77$. The sixteen-fold figure of Theorem 6 appears only at $m=200$, a screening programme, not a ward.
 
-**The residual width is the honest part of the certificate.** At the optimum the audit cannot see a band of width $0.0047$ (ten models) to $0.0141$ (fifty models, $\varepsilon=0.10$). Doubling the order roughly halves it, for fifty models at $\varepsilon=0.05$, $W$ falls from $0.008719$ at order $22$ to $0.003101$ at order $24$. A single-order audit quoted without its width is not a certificate.
+**The residual width is part of the certificate.** At the optimum the audit cannot see a band of width $0.0047$ (ten models) to $0.0141$ (fifty models, $\varepsilon=0.10$). Doubling the order roughly halves it, for fifty models at $\varepsilon=0.05$, $W$ falls from $0.008719$ at order $22$ to $0.003101$ at order $24$. A single-order audit quoted without its width is not a certificate.
 
 **Why the panel cannot be fixed by better models.** Corollary 1: characterising each model more finely does not move $W$. The width is a property of the *joint* error structure. A service that improves documentation but not co-failure recording buys nothing in certification.
 
 # 8 Numerical validation
 
-| Claim | Check | Result | Receipt |
-|---|---|---|---|
-| Theorem 1 | analytic risk of the minimax rule vs. direct summation | max deviation $1.11\times10^{-16}$ | `run_d0fc58110c69` |
-| Theorem 2 upper | $E_{m,r}\le\rho_r^{1/2}$, 24 $(m,r)$ | 24/24 | `run_35b579515d94` |
-| Theorem 2 lower | $\rho_r^{1/2}/\sqrt{m+1}\le E_{m,r}$ | 24/24 | `run_35b579515d94` |
-| Corollary 3 | $r^{*}$ ratio, $m=16$-$512$ | $0.947327$-$1.194713$ | `run_35b579515d94` |
-| Theorem 3 (i)-(iii) | regime sweep to $m=4096$ | $\theta\to1/2$; $0.347760$ at $a=1$ | `run_0e2788a0fe98` |
-| Theorem 3 (iv) | $r=m-1$, $m=4$-$24$ | $E\cdot2^{m}=1$ to $10^{-12}$ | `run_0e2788a0fe98` |
-| Theorem 4 | order jump at $\varepsilon=2^{1-m}$ | jump at $m=8,16,24$ | `run_e21943528b79` |
-| Theorem 5 | fixed codimension sweep | $\theta m^{1/4}=0.997$ at $m=24$ | `run_0e2788a0fe98` |
-| Theorem 6, Table 1 | budget table | $1.08$-$4.24$ fold at $m\le50$ | `run_ede57ec65835` |
+| Claim | Check | Result |
+|---|---|---|
+| Theorem 1 | analytic risk of the minimax rule vs. direct summation | max deviation $1.11\times10^{-16}$ |
+| Theorem 2 upper | $E_{m,r}\le\rho_r^{1/2}$, 24 $(m,r)$ | 24/24 |
+| Theorem 2 lower | $\rho_r^{1/2}/\sqrt{m+1}\le E_{m,r}$ | 24/24 |
+| Corollary 3 | $r^{*}$ ratio, $m=16$-$512$ | $0.947327$-$1.194713$ |
+| Theorem 3 (i)-(iii) | regime sweep to $m=4096$ | $\theta\to1/2$; $0.347760$ at $a=1$ |
+| Theorem 3 (iv) | $r=m-1$, $m=4$-$24$ | $E\cdot2^{m}=1$ to $10^{-12}$ |
+| Theorem 4 | order jump at $\varepsilon=2^{1-m}$ | jump at $m=8,16,24$ |
+| Theorem 5 | fixed codimension sweep | $\theta m^{1/4}=0.997$ at $m=24$ |
+| Theorem 6, Table 1 | budget table | $1.08$-$4.24$ fold at $m\le50$ |
+
+Every row is reproducible from the archived package, and each value is bound to a signed receipt in the project ledger; Appendix A maps results to scripts.
 
 # 9 Limitations
 
-The bounds are worst-case over panels consistent with the observed statistics; they are not average-case statements about one service's panel. The estimator behind Theorem 6 uses a union bound and the crude $E_{m,r}\le\rho_r^{1/2}$, so the recommended order is conservative and Table 1 overstates the annotation count somewhat. The empirical component of this work covers co-failure audits on tabular and image cohorts; audit behaviour on time-series monitoring (for example repeated measurements on the same patient) is not characterised here and is left for separate work. Constants are point estimates with receipts, not confidence intervals. The two terms the certificate cannot absorb, annotation error and label noise, enter only through $\delta$ and $t$ and are not modelled jointly.
+The bounds are worst-case over panels consistent with the observed statistics. The estimator behind Theorem 6 uses a union bound and the crude $E_{m,r}\le\rho_r^{1/2}$, so the recommended order is conservative and Table 1 overstates the annotation count somewhat. The empirical component of this work covers co-failure audits on tabular and image cohorts; monitoring repeated measurements on the same patient is not covered by these experiments. Constants are point estimates with receipts, not confidence intervals. The certificate treats annotation error and label noise only through $\delta$ and $t$; they are not modelled jointly.
 
 # Declarations
 
@@ -215,6 +217,18 @@ The bounds are worst-case over panels consistent with the observed statistics; t
 **Funding.** None.
 
 **Data and code availability.** Verification scripts, derived outputs and signed receipts are archived with the manuscript; receipts are Ed25519-signed entries in a hash-chained ledger.
+
+# Appendix A. Receipt index
+
+The numerical claims are backed by signed entries in a hash-chained ledger. The mapping from result to script is:
+
+| Run entry | Script |
+|---|---|
+| `run_d0fc58110c69` | `v93d_small_cap_closed_form.py` (Theorem 1, closed form vs. summation) |
+| `run_35b579515d94` | `v105_sharp_constant.py` (Theorem 2, two-sided bound; Corollary 3) |
+| `run_0e2788a0fe98` | `v107b_regimes.py` (Theorem 3, regimes; Theorem 5, terminal layer) |
+| `run_e21943528b79` | `v104b_last_degree.py` (Theorem 4, threshold) |
+| `run_ede57ec65835` | `v113_medical_audit_table.py` (Theorem 6, Table 1) |
 
 # References
 

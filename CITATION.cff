@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "If you use this software or the accompanying preprint, please cite it as below."
 type: software
 title: "audit-width: code and derived data for 'How many orders, how many labels? The identification width of ensemble audits'"
@@ -16,12 +16,12 @@ authors:
     given-names: Yuemin
     affiliation: "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"
     orcid: "https://orcid.org/0009-0000-3779-1772"
-version: 0.2.0
-date-released: 2026-12-08
+version: 0.2.1
+date-released: 2026-12-09
 license: CC-BY-4.0
-doi: 10.5281/zenodo.24978769
+doi: 10.5281/zenodo.24978768
 repository-code: "https://github.com/starlight334/audit-width"
-url: "https://doi.org/10.5281/zenodo.24978769"
+url: "https://doi.org/10.5281/zenodo.24978768"
 keywords:
   - clinical audit
   - ensemble auditing
